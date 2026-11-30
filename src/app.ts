@@ -5,6 +5,7 @@ import express, {
 } from "express";
 import cors from "cors";
 import cookieParser from "cookie-parser";
+import { errorHandler } from "./middleware/error.middleware";
 
 // app initialization
 const app: Application = express();
@@ -29,5 +30,7 @@ app.get("/", (req: Request, res: Response) => {
     author: "Alif",
   });
 });
+
+app.use(errorHandler);
 
 export default app;
