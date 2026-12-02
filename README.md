@@ -4,7 +4,7 @@ A modular REST API for community events and ticket bookings. Users can register 
 
 ## Project links
 
-- **Live deployment URL:** _Pending_
+- **Live deployment URL:** https://event-hive-five-kohl.vercel.app
 - **Interview video URL:** _Pending_
 
 ## Technology
