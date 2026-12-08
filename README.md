@@ -5,7 +5,8 @@ A modular REST API for community events and ticket bookings. Users can register 
 ## Project links
 
 - **Live deployment URL:** https://event-hive-five-kohl.vercel.app
-- **Interview video URL:** _Pending_
+- **Interview video URL-1:** https://drive.google.com/file/d/1Gd3Gk9IvUPRJLtwesBG3lyDjxL2IxZIo/view
+- **Interview video URL-1:** https://drive.google.com/file/d/1r2M-xy0UMEgFIQYq3vkzoUX8ykUowwNt/view
 
 ## Technology
 
@@ -85,18 +86,18 @@ Unless noted otherwise, successful responses use:
 
 Validation errors return `400` with a `Validation Error` message and an `errors` array. Business-rule errors include a clear message. Error responses do not expose stack traces or SQL details.
 
-| # | Method and endpoint | Access |
-|---|---|---|
-| 1 | `POST /api/v1/auth/signup` | Public |
-| 2 | `POST /api/v1/auth/login` | Public |
-| 3 | `POST /api/v1/events` | Organizer |
-| 4 | `GET /api/v1/events` | Public |
-| 5 | `GET /api/v1/events/:id` | Public |
-| 6 | `PATCH /api/v1/events/:id` | Authenticated event owner |
-| 7 | `DELETE /api/v1/events/:id` | Authenticated event owner |
-| 8 | `POST /api/v1/bookings` | Attendee or organizer |
-| 9 | `GET /api/v1/bookings` | Any authenticated user |
-| 10 | `PATCH /api/v1/bookings/:id/cancel` | Booking owner |
+| #   | Method and endpoint                 | Access                    |
+| --- | ----------------------------------- | ------------------------- |
+| 1   | `POST /api/v1/auth/signup`          | Public                    |
+| 2   | `POST /api/v1/auth/login`           | Public                    |
+| 3   | `POST /api/v1/events`               | Organizer                 |
+| 4   | `GET /api/v1/events`                | Public                    |
+| 5   | `GET /api/v1/events/:id`            | Public                    |
+| 6   | `PATCH /api/v1/events/:id`          | Authenticated event owner |
+| 7   | `DELETE /api/v1/events/:id`         | Authenticated event owner |
+| 8   | `POST /api/v1/bookings`             | Attendee or organizer     |
+| 9   | `GET /api/v1/bookings`              | Any authenticated user    |
+| 10  | `PATCH /api/v1/bookings/:id/cancel` | Booking owner             |
 
 ### 1. Register
 
